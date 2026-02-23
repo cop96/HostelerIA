@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Send, Sparkles, AlertCircle, CheckCircle2, Copy, BarChart3, ChevronRight, Loader2 } from 'lucide-react';
+import { Send, Sparkles, AlertCircle, CheckCircle2, Copy, BarChart3, ChevronRight, Loader2, Compass } from 'lucide-react';
+
 import { supabase } from '../lib/supabase';
 
 interface OptimizerViewProps {
@@ -18,7 +19,7 @@ const OptimizerView: React.FC<OptimizerViewProps> = ({ user }) => {
     }, [user.id]);
 
     const fetchProfile = async () => {
-        const { data, error } = await supabase
+        const { data, error: _error } = await supabase
             .from('profiles')
             .select('prompts_used, prompt_limit')
             .eq('id', user.id)

@@ -2,6 +2,7 @@
 CREATE TABLE IF NOT EXISTS public.profiles (
   id UUID PRIMARY KEY REFERENCES auth.users(id) ON DELETE CASCADE,
   username TEXT,
+  is_admin BOOLEAN DEFAULT FALSE,
   prompt_limit INTEGER DEFAULT 5,
   prompts_used INTEGER DEFAULT 0,
   updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()

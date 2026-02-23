@@ -39,7 +39,7 @@ function App() {
     setSession(null)
   }
 
-  const handleAuthSuccess = (user: any) => {
+  const handleAuthSuccess = (_user: any) => {
     // Session is updated automatically by onAuthStateChange
   }
 

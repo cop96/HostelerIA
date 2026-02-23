@@ -1,6 +1,6 @@
 import React from 'react';
-import { Compass, BookOpen, Clock, User, LogOut } from 'lucide-react';
-import { supabase } from '../lib/supabase';
+import { Compass, BookOpen, Clock, LogOut } from 'lucide-react';
+
 
 interface LayoutProps {
     children: React.ReactNode;
